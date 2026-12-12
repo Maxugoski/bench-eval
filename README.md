@@ -10,16 +10,7 @@
 </p>
 
 <p align="center">
-<a href="https://trendshift.io/repositories/5917" target="_blank"><img src="https://trendshift.io/api/badge/repositories/5917" alt="confident-ai%2Fbencheval | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-</p>
-
-<p align="center">
-    <a href="https://discord.gg/3SEyvpgu2f">
-        <img alt="discord-invite" src="https://dcbadge.limes.pink/api/server/3SEyvpgu2f?style=flat">
-    </a>
-    <a href="https://www.reddit.com/r/bencheval/">
-        <img alt="reddit-community" src="https://img.shields.io/badge/Reddit-r%2Fbencheval-FF4500?logo=reddit&logoColor=white">
-    </a>
+<a href="https://trendshift.io/repositories/5917" target="_blank"><img src="https://trendshift.io/api/badge/repositories/5917" alt="altramax%2Fbencheval | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 </p>
 
 <h4 align="center">
@@ -28,19 +19,19 @@
         <a href="#-metrics-and-features">Metrics and Features</a> |
         <a href="#-quickstart">Getting Started</a> |
         <a href="#-integrations">Integrations</a> |
-        <a href="https://www.confident-ai.com?utm_source=bencheval&utm_medium=github&utm_content=header_nav&ref_page=github/readme">Confident AI</a>
+        <a href="https://altramax.org?utm_source=bencheval&utm_medium=github&utm_content=header_nav&ref_page=github/readme">Altramax</a>
     <p>
 </h4>
 
 <p align="center">
-    <a href="https://github.com/confident-ai/bencheval/releases">
-        <img alt="GitHub release" src="https://img.shields.io/github/release/confident-ai/bencheval.svg?color=violet">
+    <a href="https://github.com/altramax/bencheval/releases">
+        <img alt="GitHub release" src="https://img.shields.io/github/release/altramax/bencheval.svg?color=violet">
     </a>
     <a href="https://colab.research.google.com/drive/1PPxYEBa6eu__LquGoFFJZkhYgWVYE6kh?usp=sharing">
         <img alt="Try Quickstart in Colab" src="https://colab.research.google.com/assets/colab-badge.svg">
     </a>
-    <a href="https://github.com/confident-ai/bencheval/blob/master/LICENSE.md">
-        <img alt="License" src="https://img.shields.io/github/license/confident-ai/bencheval.svg?color=yellow">
+    <a href="https://github.com/altramax/bencheval/blob/master/LICENSE.md">
+        <img alt="License" src="https://img.shields.io/github/license/altramax/bencheval.svg?color=yellow">
     </a>
     <a href="https://x.com/bencheval">
         <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/bencheval?style=social&logo=x">
@@ -49,14 +40,14 @@
 
 <p align="center">
     <!-- Keep these links. Translations will automatically update with the README. -->
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=de">Deutsch</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=es">Español</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=fr">français</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=ja">日本語</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=ko">한국어</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=pt">Português</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=ru">Русский</a> | 
-    <a href="https://www.readme-i18n.com/confident-ai/bencheval?lang=zh">中文</a>
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=de">Deutsch</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=es">Español</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=fr">français</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=ja">日本語</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=ko">한국어</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=pt">Português</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=ru">Русский</a> | 
+    <a href="https://www.readme-i18n.com/altramax/bencheval?lang=zh">中文</a>
 </p>
 
 **BenchEval** is a simple-to-use, open-source LLM evaluation framework, for evaluating large-language model systems. It is similar to Pytest but specialized for unit testing LLM apps. BenchEval incorporates the latest research to run evals via metrics such as G-Eval, task completion, answer relevancy, hallucination, etc., which use LLM-as-a-judge and other NLP models that run **locally on your machine**.
@@ -72,9 +63,21 @@ Use these evaluations to determine the optimal models, prompts, and architecture
 > Jev is now available in BenchEval, both in existing metrics and the latest [JevEval.](https://bencheval.com/docs/metrics-jev-eval)
 
 > [!IMPORTANT]
-> If you're already in production, [Confident AI](https://www.confident-ai.com?utm_source=bencheval&utm_medium=github&utm_content=signup_callout&ref_page=github/readme) surfaces failing traces before anyone has written an eval for them, clusters them into failure modes, and turns them into your next eval.
+> If you're already in production, [Altramax](https://altramax.org?utm_source=bencheval&utm_medium=github&utm_content=signup_callout&ref_page=github/readme) surfaces failing traces before anyone has written an eval for them, clusters them into failure modes, and turns them into your next eval.
 >
 > ![Demo GIF](assets/demo.gif)
+
+<br />
+
+## My Tech toolbox
+
+### Operating System
+
+<p>
+  <img alt="Apple" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
 
 <br />
 
@@ -179,7 +182,7 @@ Use these evaluations to determine the optimal models, prompts, and architecture
 
 # 🔌 Integrations
 
-BenchEval plugs into any LLM framework — OpenAI Agents, LangChain, CrewAI, and more — and into voice stacks like Vapi, ElevenLabs, LiveKit, and Pipecat. The same traces can go to **Confident AI** once you're live, where evals run on every production trace.
+BenchEval plugs into any LLM framework — OpenAI Agents, LangChain, CrewAI, and more — and into voice stacks like Vapi, ElevenLabs, LiveKit, and Pipecat. The same traces can go to **Altramax** once you're live, where evals run on every production trace.
 
 ## Frameworks
 
@@ -205,15 +208,15 @@ BenchEval plugs into any LLM framework — OpenAI Agents, LangChain, CrewAI, and
 
 ## ☁️ Platform + Ecosystem
 
-[Confident AI](https://www.confident-ai.com?utm_source=bencheval&utm_medium=github&utm_content=platform_section&ref_page=github/readme) is AI monitoring for applications in production. BenchEval tests what you know to test before you ship; Confident AI finds what you didn't, and it's model- and framework-agnostic.
+[Altramax](https://altramax.org?utm_source=bencheval&utm_medium=github&utm_content=platform_section&ref_page=github/readme) is AI monitoring for applications in production. BenchEval tests what you know to test before you ship; Altramax finds what you didn't, and it's model- and framework-agnostic.
 
 - Failing traces surface before anyone has written an eval for them, clustered into failure modes, with user sentiment and behavior across traces.
 - Failing traces route to the right annotators and become goldens, so production issues turn into your next eval.
 - For enterprise teams, one system for AI quality: evals, monitoring, human annotation, and voice-native observability, with governance as release gates.
-- Prefer to stay in your editor? Inspect failing traces and pull the datasets built from them in Claude Code or Cursor through Confident AI's [MCP server](https://github.com/confident-ai/confident-mcp-server).
+- Prefer to stay in your editor? Inspect failing traces and pull the datasets built from them in Claude Code or Cursor through Altramax's [MCP server](https://github.com/altramax/confident-mcp-server).
 
 <p align="center">
-  <img src="assets/confident-mcp-architecture.png" alt="Confident AI MCP Architecture" width="500">
+  <img src="assets/confident-mcp-architecture.png" alt="Altramax MCP Architecture" width="500">
 </p>
 
 <br />
@@ -637,9 +640,9 @@ cp .env.example .env.local
 # then edit .env.local (ignored by git)
 ```
 
-# BenchEval With Confident AI
+# BenchEval With Altramax
 
-[Confident AI](https://www.confident-ai.com?utm_source=bencheval&utm_medium=github&utm_content=cli_login_section&ref_page=github/readme) monitors AI applications in production. Evals run on every production trace, failing traces are clustered into failure modes, and each one can be routed to the right annotators — engineers, QA, domain experts or PMs — and turned into a golden for your next eval. The traces your app already produces with BenchEval stream to it with no code changes.
+[Altramax](https://altramax.org?utm_source=bencheval&utm_medium=github&utm_content=cli_login_section&ref_page=github/readme) monitors AI applications in production. Evals run on every production trace, failing traces are clustered into failure modes, and each one can be routed to the right annotators — engineers, QA, domain experts or PMs — and turned into a golden for your next eval. The traces your app already produces with BenchEval stream to it with no code changes.
 
 Log in from the CLI to connect:
 
@@ -651,19 +654,19 @@ Test runs also appear on the platform once you're logged in.
 
 ![Demo GIF](assets/demo.gif)
 
-Prefer to stay in your IDE? Inspect failing traces and pull the datasets built from them through [Confident AI's MCP server](https://github.com/confident-ai/confident-mcp-server) without leaving your editor.
+Prefer to stay in your IDE? Inspect failing traces and pull the datasets built from them through [Altramax's MCP server](https://github.com/altramax/confident-mcp-server) without leaving your editor.
 
 <p align="center">
-  <img src="assets/confident-mcp-architecture.png" alt="Confident AI MCP Architecture" width="500">
+  <img src="assets/confident-mcp-architecture.png" alt="Altramax MCP Architecture" width="500">
 </p>
 
-Learn more in the [Confident AI documentation](https://www.confident-ai.com/docs?utm_source=bencheval&utm_medium=github&utm_content=cloud_docs&ref_page=github/readme).
+Learn more in the [Altramax documentation](https://altramax.org/docs?utm_source=bencheval&utm_medium=github&utm_content=cloud_docs&ref_page=github/readme).
 
 <br />
 
 # Contributing
 
-Please read [CONTRIBUTING.md](https://github.com/confident-ai/bencheval/blob/main/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
+Please read [CONTRIBUTING.md](https://github.com/Maxugoski/bench-eval/blob/main/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
 <br />
 
@@ -671,7 +674,7 @@ Please read [CONTRIBUTING.md](https://github.com/confident-ai/bencheval/blob/mai
 
 Features:
 
-- [x] Integration with Confident AI
+- [x] Integration with Altramax
 - [x] Implement G-Eval
 - [x] Implement RAG metrics
 - [x] Implement Conversational metrics
@@ -684,10 +687,10 @@ Features:
 
 # Authors
 
-Built by the founders of Confident AI. Contact jeffreyip@confident-ai.com for all enquiries.
+Built by the founders of Wordwise AI. Contact ugochukwu.ogoke@altramax.org for all enquiries.
 
 <br />
 
 # License
 
-BenchEval is licensed under Apache 2.0 - see the [LICENSE.md](https://github.com/confident-ai/bencheval/blob/main/LICENSE.md) file for details.
+BenchEval is licensed under Apache 2.0 - see the [LICENSE.md](https://github.com/Maxugoski/bench-eval/blob/main/LICENSE.md) file for details.
