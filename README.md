@@ -69,18 +69,6 @@ Use these evaluations to determine the optimal models, prompts, and architecture
 
 <br />
 
-## My Tech toolbox
-
-### Operating System
-
-<p>
-  <img alt="Apple" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
-<br />
-
 # 🔥 Metrics and Features
 
 - 📐 Large variety of ready-to-use LLM eval metrics (all with explanations) powered by **ANY** LLM of your choice, statistical methods, or NLP models that run **locally on your machine** covering all use cases:
